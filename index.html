@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Netflix-Style Landing — Capstone</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/utilities.css" />
+  </head>
+  <body>
+    <header id="site-header" class="header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+            alt="Logo"
+            class="logo"
+          />
+        </div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#new">New</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="profile">
+          <!-- profile.svg stored in assets/icons -->
+          <img
+            src="assets/icons/profile-icon.jpg"
+            alt="Profile"
+            class="profile-icon"
+          />
+        </div>
+        <button class="hamburger" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <h1 class="hero-title">Watch something memorable.</h1>
+          <p class="hero-sub">
+            Stream movies, series and more — all in one place.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#trending">Watch Now</a>
+            <a class="btn btn-outline" href="#new">Browse</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT ROWS -->
+    <main>
+      <section id="trending" class="row">
+        <div class="container">
+          <h2>Trending Now</h2>
+          <div class="cards scroll-x">
+            <article class="card">
+              <img src="assets/images/poster-one.jpeg" alt="Card 1" />
+              <h3>Muri and Ko</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-two.jpeg" alt="Card 2" />
+              <h3>Prophet Suddenly</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-three.jpeg" alt="Card 3" />
+              <h3>Miracle</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-four.jpeg" alt="Card 4" />
+              <h3>Induction</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="new" class="row alt">
+        <div class="container">
+          <h2>New Releases</h2>
+          <div class="cards grid-4">
+            <article class="card">
+              <img src="assets/images/poster-five.jpeg" alt="Card 5" />
+              <h3>Jason Statham</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-six.jpeg" alt="Card 6" />
+              <h3>Boss</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-seven.jpeg" alt="Card 7" />
+              <h3>Kirk Genesis</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-eight.jpeg" alt="Card 8" />
+              <h3>Team</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="continue" class="row">
+        <div class="container">
+          <h2>Continue Watching</h2>
+          <div class="cards scroll-x">
+            <article class="card">
+              <img src="assets/images/poster-seven.jpeg" alt="Card 9" />
+              <h3>Kirk Genesis</h3>
+            </article>
+            <article class="card">
+              <img src="assets/images/poster-eight.jpeg" alt="Card 10" />
+              <h3>Team</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- CONTACT / FOOTER -->
+    <footer id="contact" class="footer">
+      <div class="container footer-inner">
+        <div class="footer-links">
+          <a href="#">Audio and Subtitles</a>
+          <a href="#">Privacy</a>
+          <a href="#">Help Center</a>
+        </div>
+        <p class="copyright">&copy; 2025 Samuel Benson</p>
+      </div>
+    </footer>
+  </body>
+</html>

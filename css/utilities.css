@@ -1,0 +1,9 @@
+/* Optional small utility classes */
+
+.hide{display:none}
+.mt-2{margin-top:.5rem}
+.mb-2{margin-bottom:.5rem}
+.text-muted{color:#b3b3b3}
+.center{text-align:center}
+.flex{display:flex}
+.justify-between{justify-content:space-between}
